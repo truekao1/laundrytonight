@@ -1,0 +1,16 @@
+{
+  "name": "laundrytonight",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LaundryTonight: 24-hour laundromats and same-day wash and fold, city by city.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "check": "node scripts/check.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}

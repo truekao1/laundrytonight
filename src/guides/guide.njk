@@ -1,0 +1,37 @@
+---
+layout: base.njk
+permalink: /guides/same-day-and-late-night-laundry/
+eleventyComputed:
+  title: "Getting laundry done late at night or the same day · {{ site.name }}"
+  description: "How to choose between self-service, drop-off wash and fold, and laundry pickup when you need clean clothes quickly."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "Getting laundry done late at night or the same day"
+    datePublished: "2027-01-01"
+    dateModified: "2027-01-01"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: "Laundry guide"
+      url: /guides/same-day-and-late-night-laundry/
+---
+<article>
+  <header class="page-hero wrap">
+    {% include "partials/breadcrumbs.njk" %}
+    <h1>{{ site.guide.title }}</h1>
+  </header>
+  <div class="wrap prose">
+<h2>Three ways to get it done</h2><ul><li><strong>Self-service:</strong> You stay and do the washing. This is usually the option with the longest hours.</li><li><strong>Drop-off wash and fold:</strong> Staff wash, dry and fold your clothes. Ask about the last drop-off time and when the order will be ready.</li><li><strong>Pickup and delivery:</strong> A service collects from your door. This usually needs more lead time.</li></ul><h2>Check payment before you go</h2><p>Some laundromats are coin-only or mostly coin-based; others accept only a card or app. Bring a payment method the location accepts.</p><h2>Compare prices</h2><p>Wash and fold is often priced per pound. Ask whether there is a minimum weight, whether bedding costs extra, and whether faster service carries a surcharge.</p><h2>Late at night</h2><p>A 24-hour laundromat may have staff only during part of the day. Check whether the location says it is attended overnight, and ask about the time of the last wash if the location closes.</p><h2>Holidays</h2><p>Even locations that are normally open every day can change hours on holidays. Check the business's page or call before carrying a load across town.</p>
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+  {% include "partials/affiliate.njk" %}
+  </div>
+</article>

@@ -1,0 +1,107 @@
+{
+  "city": "Los Angeles",
+  "state": "CA",
+  "stateName": "California",
+  "citySlug": "los-angeles",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Late-night and same-day laundry in Los Angeles, CA: published hours and service details from 3 local providers.",
+  "intro": "Los Angeles has 24-hour self-service laundromats downtown, near Westlake and in Highland Park, with different deadlines for same-day wash and fold.",
+  "listings": [
+    {
+      "name": "King Laundry",
+      "website": "https://kinglaundry.com/",
+      "address": {
+        "street": "1980 Maple Ave",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90011"
+      },
+      "phone": "(323) 708-4000",
+      "hours": "Open 24 hours",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service, drop-off wash and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "From $2 per pound; fastest option $4 per pound, ready in 6 hours or less (listed January 1, 2027)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://kinglaundry.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "SoCal Wash and Fold — 6th Street",
+      "website": "https://www.socalwashandfold.com/locations/6thstreet/",
+      "address": {
+        "street": "1800 W 6th St",
+        "locality": "Los Angeles",
+        "region": "CA",
+        "postalCode": "90057"
+      },
+      "phone": "(818) 429-3407",
+      "hours": "Self-service open 24 hours; wash and fold 7:00 AM–10:00 PM daily",
+      "facts": [
+        {
+          "label": "Drop-off deadlines",
+          "value": "Same-day: 6:00 PM; next-day: 10:00 PM"
+        },
+        {
+          "label": "Payment",
+          "value": "Coin operated; change machine on site"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.socalwashandfold.com/locations/6thstreet/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "SoCal Wash and Fold — Highland Park",
+      "website": "https://www.socalwashandfold.com/locations/highlandpark/",
+      "address": {
+        "street": "5922 Monterey Rd",
+        "locality": "Highland Park",
+        "region": "CA",
+        "postalCode": "90042"
+      },
+      "phone": "(818) 429-3407",
+      "hours": "Self-service open 24 hours; wash and fold 7:00 AM–10:00 PM daily",
+      "facts": [
+        {
+          "label": "Drop-off deadlines",
+          "value": "Same-day: 6:00 PM; next-day: 10:00 PM"
+        },
+        {
+          "label": "Payment",
+          "value": "Coin, credit and debit cards, Apple Pay and Google Pay"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.socalwashandfold.com/locations/highlandpark/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "At the SoCal Wash and Fold locations, arriving after 6:00 PM means same-day wash and fold is no longer available, even though self-service machines remain open."
+  ],
+  "faqs": [
+    {
+      "q": "Are the Los Angeles laundromats' wash-and-fold counters open all night?",
+      "a": "Not always. SoCal Wash and Fold lists 24-hour self-service, but wash and fold runs from 7:00 AM to 10:00 PM daily."
+    }
+  ]
+}

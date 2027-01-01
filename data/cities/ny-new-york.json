@@ -1,0 +1,107 @@
+{
+  "city": "New York",
+  "state": "NY",
+  "stateName": "New York",
+  "citySlug": "new-york",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Late-night and same-day laundry in New York, NY: published hours and service details from 3 local providers.",
+  "intro": "New York has attended 24-hour laundromats in Harlem, Brooklyn and Queens that also offer wash and fold.",
+  "listings": [
+    {
+      "name": "Clean Rite Center — Harlem",
+      "website": "https://www.cleanritecenter.com/stores/126cr/",
+      "address": {
+        "street": "270 West 145th Street",
+        "locality": "New York",
+        "region": "NY",
+        "postalCode": "10039"
+      },
+      "phone": "(212) 933-0799",
+      "hours": "Open 24 hours; staff on site 24/7",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service, wash and fold, pickup and delivery"
+        },
+        {
+          "label": "Payment",
+          "value": "Card or app; no coins"
+        },
+        {
+          "label": "Parking",
+          "value": "No"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.cleanritecenter.com/stores/126cr/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Clean Rite Center — Sunset Park",
+      "website": "https://www.cleanritecenter.com/stores/clean-rite-center-6214ave-brooklynny/",
+      "phone": "(718) 832-2276",
+      "hours": "Open 24 hours, 7 days; fully attended",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service and same-day wash and fold"
+        },
+        {
+          "label": "Payment",
+          "value": "LaundryCat app or reloadable card; no coins"
+        },
+        {
+          "label": "Parking",
+          "value": "On-site parking"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.cleanritecenter.com/stores/clean-rite-center-6214ave-brooklynny/"
+        }
+      ],
+      "lastChecked": "2027-01-01",
+      "locationNote": "621 4th Ave, Brooklyn, New York"
+    },
+    {
+      "name": "Farmers Laundromat",
+      "website": "https://www.farmerslaundromat.com/",
+      "address": {
+        "street": "114-46 Farmers Blvd",
+        "locality": "Queens",
+        "region": "NY",
+        "postalCode": "11412"
+      },
+      "phone": "(718) 400-8393",
+      "hours": "Open 24 hours, 7 days",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service and same-day wash-and-fold drop-off"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.farmerslaundromat.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "Both Clean Rite Center locations listed here are coin-free.",
+    "Many pickup services serve all or part of the city; check your ZIP code before booking."
+  ],
+  "faqs": [
+    {
+      "q": "Which listed New York laundromat has parking?",
+      "a": "Clean Rite Center at 621 4th Ave in Brooklyn lists on-site parking. The Harlem location lists no parking."
+    }
+  ]
+}
