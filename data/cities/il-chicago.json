@@ -1,0 +1,356 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "stateName": "Illinois",
+  "citySlug": "chicago",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Late-night laundromats and wash and fold in Chicago, IL: published hours and service details from 11 local providers.",
+  "intro": "Several Chicago laundromats stay open until 11:00 PM or midnight, and one Speed Queen location publishes 24-hour opening on some days. Many also offer next-day or same-day wash and fold.",
+  "listings": [
+    {
+      "name": "TapWash Laundry",
+      "website": "https://www.tapwash.com/",
+      "address": {
+        "street": "7067 N. Western Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60645"
+      },
+      "phone": "(773) 754-4824",
+      "hours": "Daily 6:00 AM–11:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Coin laundry, wash and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Ready within 24 hours; from $1.30/lb with a $13 minimum, as listed on 2027-01-01"
+        },
+        {
+          "label": "Last wash",
+          "value": "10:00 PM"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.tapwash.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Fresh Laundromat — Ashburn/Scottsdale",
+      "website": "https://www.myfreshlaundry.com/",
+      "address": {
+        "street": "8105 S Cicero Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60652"
+      },
+      "phone": "(872) 267-7109",
+      "hours": "Mon–Fri 6:00 AM–10:00 PM; Sat–Sun 5:00 AM–10:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry, drop-off and pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Ready in 24 hours; $1.85 per pound, 15 lb minimum, as listed on 2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.myfreshlaundry.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Fresh Laundromat — Little Village",
+      "website": "https://www.myfreshlaundry.com/",
+      "address": {
+        "street": "3141 W Cermak Rd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60623"
+      },
+      "phone": "(773) 475-6967",
+      "hours": "Mon–Fri 6:00 AM–10:00 PM; Sat–Sun 5:00 AM–10:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://www.myfreshlaundry.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "WaveMAX Laundry Chicago",
+      "website": "https://wavemaxlaundry.com/chicago-il/",
+      "address": {
+        "street": "4830 W Diversey Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60639"
+      },
+      "phone": "(773) 853-0246",
+      "hours": "Daily 7:00 AM–10:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Fully attended self-service laundry and wash, dry and fold"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Ready within 24 hours; starting at $1.90/lb, minimum 15 lbs, as listed on 2027-01-01"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://wavemaxlaundry.com/chicago-il/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Spin It Up Laundry",
+      "website": "https://spinituplaundry.net/",
+      "address": {
+        "street": "3710 N Kimball Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60618"
+      },
+      "phone": "(773) 654-1275",
+      "hours": "Daily 6:00 AM–12:00 AM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry, wash-and-fold drop-off, pickup and delivery"
+        },
+        {
+          "label": "Same-day",
+          "value": "Same Day Rush with a 3:00 PM cutoff; $1.75/lb, as listed on 2027-01-01"
+        },
+        {
+          "label": "Last wash",
+          "value": "10:30 PM"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://spinituplaundry.net/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "BrightSpin Laundry — Lincoln",
+      "website": "https://mybrightspin.com/",
+      "address": {
+        "street": "5353 N Lincoln Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60625"
+      },
+      "phone": "773-754-0891",
+      "hours": "Daily 6:00 AM–12:00 AM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry, wash and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Drop-off laundry cleaned and folded by the next day"
+        },
+        {
+          "label": "Last wash",
+          "value": "10:30 PM"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://mybrightspin.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Sunnyside Laundry",
+      "website": "https://sunnyside-laundry.com/",
+      "address": {
+        "street": "4445 N Pulaski Rd",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60630"
+      },
+      "phone": "(312) 834-7712",
+      "hours": "Daily 6:00 AM–9:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service and attended laundromat, wash and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Next-day and same-day options; same-day service is $1.10 per lb with a 20 lb minimum, as listed on 2027-01-01"
+        },
+        {
+          "label": "Last wash",
+          "value": "8:00 PM"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://sunnyside-laundry.com/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Speed Queen Laundry — 3333 N Milwaukee Ave",
+      "website": "https://stores.speedqueenlaundry.com/il/chicago/3333-n-milwaukee-ave",
+      "address": {
+        "street": "3333 N Milwaukee Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60641"
+      },
+      "phone": "(773) 249-2999",
+      "hours": "Daily 5:30 AM–12:00 AM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry, drop-off wash, dry and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Next-day and same-day wash, dry and fold listed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://stores.speedqueenlaundry.com/il/chicago/3333-n-milwaukee-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Speed Queen Laundry — 6808 W Grand Ave",
+      "website": "https://stores.speedqueenlaundry.com/il/chicago/6808-w-grand-ave",
+      "address": {
+        "street": "6808 W Grand Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60707"
+      },
+      "phone": "(312) 660-3556",
+      "hours": "Sat–Mon open 24 hours; Tue–Fri 6:00 AM–12:00 AM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry, drop-off wash, dry and fold, pickup and delivery"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Next-day and same-day wash, dry and fold listed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://stores.speedqueenlaundry.com/il/chicago/6808-w-grand-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Speed Queen Laundry — 4059 W North Ave",
+      "website": "https://stores.speedqueenlaundry.com/il/chicago/4059-w-north-ave",
+      "address": {
+        "street": "4059 W North Ave",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60639"
+      },
+      "phone": "(773) 231-6333",
+      "hours": "Daily 7:00 AM–11:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry and drop-off wash, dry and fold"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Next-day and same-day wash, dry and fold listed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://stores.speedqueenlaundry.com/il/chicago/4059-w-north-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Speed Queen Laundry — South Kedzie Avenue",
+      "website": "https://stores.speedqueenlaundry.com/il/chicago/4312-4314-south-kedzie-avenue",
+      "address": {
+        "street": "4312 - 4314 South Kedzie Avenue",
+        "locality": "Chicago",
+        "region": "IL",
+        "postalCode": "60632"
+      },
+      "phone": "(773) 920-2891",
+      "hours": "Mon–Fri 7:00 AM–12:00 AM; Sat–Sun 6:00 AM–11:00 PM",
+      "facts": [
+        {
+          "label": "Services",
+          "value": "Self-service laundry and drop-off wash, dry and fold"
+        },
+        {
+          "label": "Wash and fold",
+          "value": "Next-day and same-day wash, dry and fold listed"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Provider's page",
+          "url": "https://stores.speedqueenlaundry.com/il/chicago/4312-4314-south-kedzie-avenue"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "Last-wash times can be earlier than closing: Sunnyside Laundry closes at 9:00 PM and lists its last wash at 8:00 PM.",
+    "Fresh Laundromat's Little Village location is listed as self-service only; its Ashburn/Scottsdale location accepts drop-off wash and fold."
+  ],
+  "faqs": [
+    {
+      "q": "Which listed Chicago laundromat is open 24 hours?",
+      "a": "Speed Queen Laundry at 6808 W Grand Ave lists 24-hour opening on Saturday, Sunday and Monday. From Tuesday through Friday it lists 6:00 AM to midnight."
+    },
+    {
+      "q": "Where can I wash clothes until midnight in Chicago?",
+      "a": "Spin It Up Laundry, BrightSpin Laundry on Lincoln Ave and Speed Queen Laundry on N Milwaukee Ave list closing at midnight every day. Fresh Laundromat's two Chicago stores here close at 10:00 PM."
+    }
+  ]
+}
